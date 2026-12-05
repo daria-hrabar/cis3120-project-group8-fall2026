@@ -1,0 +1,142 @@
+﻿State,State-County,Pollutant,Emissions Tons,Pollutant Type,Site Name,EIS Facility ID,Facility Type,Street Address,NAICS,EPA Region,FIPS,Lat,Lon
+New Jersey,NJ-Essex,1-Methylnaphthalene,0.02831703,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,"1,3-Butadiene",8.2891725905,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,2-Methylnaphthalene,1.0116484512,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,"2,2,4-Trimethylpentane",0.18951955186,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Acenaphthene,0.0004843782,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Acenaphthylene,0.002733752,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Acetaldehyde,20.9894620096,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Acrolein,12.02708090306,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Anthracene,0.00056470019226,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Benz[a]Anthracene,6.648208013e-05,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Benzene,8.493296059,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Benzo[a]Pyrene,6.6433583362e-05,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Benzo[b]Fluoranthene,7.96135e-05,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,"Benzo[g,h,i,]Perylene",0.000172518206371,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Benzo[k]Fluoranthene,7.96135e-05,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Carbon Monoxide,4148.5300192,CAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Chrysene,6.647472991000001e-05,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Cumene,0.01473274671,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Elemental Carbon portion of PM2.5-PRI,12.9925258,Other,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Ethyl Benzene,0.9452714986,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Fluoranthene,0.0006052804162,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Fluorene,0.0010018659,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Formaldehyde,60.486944991,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Hexane,0.1951935178,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,"Indeno[1,2,3-c,d]Pyrene",5.307965e-05,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Lead,0.036912014,CAP/HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,m-Xylene,0.2334221,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Methanol,8.864204908,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Naphthalene,2.719047166,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Nitrate portion of PM2.5-PRI,0.000696643,Other,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Nitrogen Oxides,3134.4760348,CAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,o-Xylene,0.9294131977,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Organic Carbon portion of PM2.5-PRI,7.37161291,Other,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Phenanthrene,0.0016918679838,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Phenol,3.482094436,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,PM2.5 Primary (Filt + Cond),37.96984159,CAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,PM10 Primary (Filt + Cond),38.28008239,CAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,PM10-Primary from certain diesel engines,0.178008,Other,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,PM25-Primary from certain diesel engines,0.175485,Other,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Propionaldehyde,3.57489020906,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Remaining PMFINE portion of PM2.5-PRI,15.05734931,Other,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Styrene,1.5190226469,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Sulfate Portion of PM2.5-PRI,2.547666371,Other,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Sulfur Dioxide,342.3553861,CAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Toluene,3.574105852,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Volatile Organic Compounds,500.35656266,CAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New Jersey,NJ-Essex,Xylenes (Mixed Isomers),1.411543652,HAP,Newark Liberty Intl,9376211,Airport,Unknown,Other Airport Operations,2,34013,40.690265,-74.176413
+New York,NY-Queens,1-Methylnaphthalene,0.027669,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,"1,3-Butadiene",12.501263601,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,2-Methylnaphthalene,1.523104675,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,"2,2,4-Trimethylpentane",0.21136860084,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Acenaphthene,0.0004938492,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Acenaphthylene,0.002787144,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Acetaldehyde,31.6646903924,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Acrolein,18.13797159984,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Anthracene,0.0005755069813,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Benz[a]Anthracene,6.774790631999999e-05,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Benzene,12.720765392,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Benzo[a]Pyrene,6.771439229e-05,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Benzo[b]Fluoranthene,8.116819999999999e-05,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,"Benzo[g,h,i,]Perylene",0.000175886308277,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Benzo[k]Fluoranthene,8.116819999999999e-05,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Carbon Monoxide,5727.920595,CAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Chrysene,6.774282517999999e-05,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Cumene,0.02218113337,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Elemental Carbon portion of PM2.5-PRI,17.9549496,Other,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Ethyl Benzene,1.38995481,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Fluoranthene,0.0006166255272,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Fluorene,0.0010214425,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Formaldehyde,91.273934404,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Hexane,0.2180441352,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,"Indeno[1,2,3-c,d]Pyrene",5.411756e-05,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Lead,0.044152226,CAP/HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,m-Xylene,0.2608719,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Methanol,13.34566104,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Naphthalene,4.071139169,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Nitrate portion of PM2.5-PRI,0.000904381,Other,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Nitrogen Oxides,5152.1959974,CAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,o-Xylene,1.35765098,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Organic Carbon portion of PM2.5-PRI,10.1110934,Other,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Phenanthrene,0.001722766274,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Phenol,5.289766686,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,PM2.5 Primary (Filt + Cond),52.3128311,CAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,PM10 Primary (Filt + Cond),52.625008,CAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,PM10-Primary from certain diesel engines,0.289385,Other,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,PM25-Primary from certain diesel engines,0.288534,Other,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Propionaldehyde,5.39598924484,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Remaining PMFINE portion of PM2.5-PRI,20.7283392,Other,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Styrene,2.2918146346,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Sulfate Portion of PM2.5-PRI,3.517555255,Other,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Sulfur Dioxide,508.20245475,CAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Toluene,5.223317923,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Volatile Organic Compounds,750.10810334,CAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,Xylenes (Mixed Isomers),2.117808012,HAP,John F Kennedy Intl,9333311,Airport,Unknown,Other Airport Operations,2,36081,40.644653,-73.784401
+New York,NY-Queens,1-Methylnaphthalene,0.03370504,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,"1,3-Butadiene",3.3125216965,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,2-Methylnaphthalene,0.4043148972,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,"2,2,4-Trimethylpentane",0.11098204131,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Acenaphthene,0.0001699482,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Acenaphthylene,0.0009591822,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Acetaldehyde,8.3864027535,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Acrolein,4.80671506696,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Anthracene,0.0001982161808,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Benz[a]Anthracene,2.3338337952e-05,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Benzene,3.434132583,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Benzo[a]Pyrene,2.3315463754e-05,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Benzo[b]Fluoranthene,2.79338e-05,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,"Benzo[g,h,i,]Perylene",6.053134234089999e-05,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Benzo[k]Fluoranthene,2.79338e-05,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Carbon Monoxide,2189.9062669,CAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Chrysene,2.333487175e-05,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Cumene,0.005888081186,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Elemental Carbon portion of PM2.5-PRI,7.2996968,Other,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Ethyl Benzene,0.3930151413,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Fluoranthene,0.0002125478898,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Fluorene,0.0003515179,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Formaldehyde,24.167301864,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Hexane,0.1136682608,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,"Indeno[1,2,3-c,d]Pyrene",1.862343e-05,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Lead,0.012059332,CAP/HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,m-Xylene,0.1369199,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Methanol,3.542664077,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Naphthalene,1.083607318,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Nitrate portion of PM2.5-PRI,0.0002914662,Other,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Nitrogen Oxides,1430.378411,CAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,o-Xylene,0.3927949848,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Organic Carbon portion of PM2.5-PRI,4.15516957,Other,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Phenanthrene,0.0005944089999,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Phenol,1.325847995,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,PM2.5 Primary (Filt + Cond),21.42100927,CAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,PM10 Primary (Filt + Cond),21.54962731,CAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,PM10-Primary from certain diesel engines,0.0231031,Other,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,PM25-Primary from certain diesel engines,0.0199423,Other,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Propionaldehyde,1.42748654586,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Remaining PMFINE portion of PM2.5-PRI,8.522259528,Other,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Styrene,0.6069795874,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Sulfate Portion of PM2.5-PRI,1.4435855668,Other,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Sulfur Dioxide,191.19782283,CAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Toluene,1.494876297,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Volatile Organic Compounds,201.97562588,CAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
+New York,NY-Queens,Xylenes (Mixed Isomers),0.5621918567,HAP,La Guardia,9333211,Airport,Unknown,Other Airport Operations,2,36081,40.775519,-73.872557
